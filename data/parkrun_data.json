@@ -20760,5 +20760,68 @@
     "enriched": {
       "totalFinishers": 0
     }
+  },
+  {
+    "athleteId": "500760",
+    "athleteName": "Gary Manley",
+    "event": "Abbot’s Wood",
+    "eventUrl": "https://www.parkrun.org.uk/abbotswood/results/32/",
+    "date": "12/12/2026",
+    "runNumber": 32,
+    "position": 5,
+    "time": "20:13",
+    "ageGrade": "67.02%",
+    "enriched": {
+      "totalFinishers": 111,
+      "finishPercentile": 95.5,
+      "ageCategory": "VM35-39",
+      "categoryPosition": 1,
+      "categoryTotal": 5,
+      "gender": "Male",
+      "genderPosition": 4,
+      "genderTotal": 45
+    }
+  },
+  {
+    "athleteId": "995019",
+    "athleteName": "Alf Oseni",
+    "event": "Great Lines",
+    "eventUrl": "https://www.parkrun.org.uk/greatlines/results/603/",
+    "date": "12/12/2026",
+    "runNumber": 603,
+    "position": 199,
+    "time": "33:45",
+    "ageGrade": "48.79%",
+    "enriched": {
+      "totalFinishers": 344,
+      "finishPercentile": 42.2,
+      "ageCategory": "VM60-64",
+      "categoryPosition": 11,
+      "categoryTotal": 15,
+      "gender": "Male",
+      "genderPosition": 132,
+      "genderTotal": 158
+    }
+  },
+  {
+    "athleteId": "350599",
+    "athleteName": "Katie Manley",
+    "event": "Abbot’s Wood",
+    "eventUrl": "https://www.parkrun.org.uk/abbotswood/results/32/",
+    "date": "12/12/2026",
+    "runNumber": 32,
+    "position": 59,
+    "time": "33:37",
+    "ageGrade": "45.51%",
+    "enriched": {
+      "totalFinishers": 111,
+      "finishPercentile": 46.8,
+      "ageCategory": "VW40-44",
+      "categoryPosition": 4,
+      "categoryTotal": 6,
+      "gender": "Female",
+      "genderPosition": 17,
+      "genderTotal": 37
+    }
   }
 ]
