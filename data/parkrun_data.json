@@ -20865,5 +20865,68 @@
       "genderPosition": 11,
       "genderTotal": 28
     }
+  },
+  {
+    "athleteId": "500760",
+    "athleteName": "Gary Manley",
+    "event": "Abbot’s Wood",
+    "eventUrl": "https://www.parkrun.org.uk/abbotswood/results/34/",
+    "date": "26/12/2026",
+    "runNumber": 34,
+    "position": 1,
+    "time": "19:32",
+    "ageGrade": "69.37%",
+    "enriched": {
+      "totalFinishers": 160,
+      "finishPercentile": 99.4,
+      "ageCategory": "VM35-39",
+      "categoryPosition": 1,
+      "categoryTotal": 8,
+      "gender": "Male",
+      "genderPosition": 1,
+      "genderTotal": 64
+    }
+  },
+  {
+    "athleteId": "500760",
+    "athleteName": "Gary Manley",
+    "event": "Eastbourne",
+    "eventUrl": "https://www.parkrun.org.uk/eastbourne/results/723/",
+    "date": "25/12/2026",
+    "runNumber": 723,
+    "position": 49,
+    "time": "21:24",
+    "ageGrade": "63.32%",
+    "enriched": {
+      "totalFinishers": 615,
+      "finishPercentile": 92.0,
+      "ageCategory": "VM35-39",
+      "categoryPosition": 7,
+      "categoryTotal": 29,
+      "gender": "Male",
+      "genderPosition": 44,
+      "genderTotal": 316
+    }
+  },
+  {
+    "athleteId": "350599",
+    "athleteName": "Katie Manley",
+    "event": "Eastbourne",
+    "eventUrl": "https://www.parkrun.org.uk/eastbourne/results/723/",
+    "date": "25/12/2026",
+    "runNumber": 723,
+    "position": 216,
+    "time": "27:35",
+    "ageGrade": "55.47%",
+    "enriched": {
+      "totalFinishers": 615,
+      "finishPercentile": 64.9,
+      "ageCategory": "VW40-44",
+      "categoryPosition": 5,
+      "categoryTotal": 21,
+      "gender": "Female",
+      "genderPosition": 36,
+      "genderTotal": 233
+    }
   }
 ]
