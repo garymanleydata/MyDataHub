@@ -20928,5 +20928,82 @@
       "genderPosition": 36,
       "genderTotal": 233
     }
+  },
+  {
+    "athleteId": "500760",
+    "athleteName": "Gary Manley",
+    "event": "Abbot’s Wood",
+    "eventUrl": "https://www.parkrun.org.uk/abbotswood/results/35/",
+    "date": "02/01/2027",
+    "runNumber": 35,
+    "position": 1,
+    "time": "19:54",
+    "ageGrade": "68.09%",
+    "enriched": {
+      "totalFinishers": 168,
+      "finishPercentile": 99.4,
+      "ageCategory": "VM35-39",
+      "categoryPosition": 1,
+      "categoryTotal": 9,
+      "gender": "Male",
+      "genderPosition": 1,
+      "genderTotal": 75
+    }
+  },
+  {
+    "athleteId": "500760",
+    "athleteName": "Gary Manley",
+    "event": "Eastbourne",
+    "eventUrl": "https://www.parkrun.org.uk/eastbourne/results/725/",
+    "date": "01/01/2027",
+    "runNumber": 725,
+    "position": 29,
+    "time": "23:05",
+    "ageGrade": "58.70%",
+    "enriched": {
+      "totalFinishers": 325,
+      "finishPercentile": 91.1,
+      "ageCategory": "VM35-39",
+      "categoryPosition": 8,
+      "categoryTotal": 31,
+      "gender": "Male",
+      "genderPosition": 26,
+      "genderTotal": 179
+    }
+  },
+  {
+    "athleteId": "350599",
+    "athleteName": "Katie Manley",
+    "event": "Abbot’s Wood",
+    "eventUrl": "https://www.parkrun.org.uk/abbotswood/results/35/",
+    "date": "02/01/2027",
+    "runNumber": 35,
+    "position": 52,
+    "time": "30:11",
+    "ageGrade": "50.69%",
+    "enriched": {
+      "totalFinishers": 0
+    }
+  },
+  {
+    "athleteId": "350599",
+    "athleteName": "Katie Manley",
+    "event": "Eastbourne",
+    "eventUrl": "https://www.parkrun.org.uk/eastbourne/results/725/",
+    "date": "01/01/2027",
+    "runNumber": 725,
+    "position": 152,
+    "time": "29:25",
+    "ageGrade": "52.01%",
+    "enriched": {
+      "totalFinishers": 325,
+      "finishPercentile": 53.2,
+      "ageCategory": "VW40-44",
+      "categoryPosition": 5,
+      "categoryTotal": 10,
+      "gender": "Female",
+      "genderPosition": 29,
+      "genderTotal": 111
+    }
   }
 ]
